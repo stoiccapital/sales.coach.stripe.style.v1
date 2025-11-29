@@ -13,20 +13,20 @@ export function FAQSection() {
 
   const faqs: FAQItem[] = [
     {
-      question: "[Question text]",
-      answer: "[Answer text in 2-3 sentences]",
+      question: "How does the Deal Loop work in practice?",
+      answer: "The Deal Loop is a weekly review of active opportunities against a short checklist: single-threading, decision criteria, next steps, and close dates. Each deal leaves the review with a dated, owned next step tied to a customer action—or a clear decision to pause or clean it out of the pipeline.",
     },
     {
-      question: "[Question text]",
-      answer: "[Answer text in 2-3 sentences]",
+      question: "Does this replace our CRM?",
+      answer: "No. Enterprise Deal OS sits on top of your existing CRM. It defines how you use fields, stages, notes, and activities so that the data reflects reality. The workflows can be run from reports or views you already have in place.",
     },
     {
-      question: "[Question text]",
-      answer: "[Answer text in 2-3 sentences]",
+      question: "How much time does this require per week?",
+      answer: "Once the system is set up, most teams run the Deal Loop in about 30 minutes per week per seller. Monthly pipeline scoring and quarterly forecast calibration are batched, and often fit into existing review meetings.",
     },
     {
-      question: "[Question text]",
-      answer: "[Answer text in 2-3 sentences]",
+      question: "How quickly do teams usually see changes?",
+      answer: "Most teams notice improvements in deal hygiene and stage accuracy within one cycle, assuming the weekly loop is followed. Forecast stability and quarter-end variance typically improve over a few cycles as the rules are applied consistently.",
     },
   ];
 

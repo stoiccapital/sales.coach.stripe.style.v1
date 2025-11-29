@@ -78,7 +78,7 @@ export function Footer({
           <div className="space-y-4">
             <h3 className="text-xl font-semibold">{brandLabel}</h3>
             <p className="text-sm text-muted-foreground max-w-md">
-              [One-line brand description or tagline]
+              Enterprise Deal OS is a clear operating model for running enterprise pipelines with less variance, better visibility, and more stable forecasts.
             </p>
           </div>
 

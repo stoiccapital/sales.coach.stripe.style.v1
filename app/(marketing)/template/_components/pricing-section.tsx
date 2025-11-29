@@ -5,42 +5,42 @@ import { Button } from "../../_components/ui/button";
 export function PricingSection() {
   const plans = [
     {
-      name: "[Plan name]",
-      price: "$[amount]",
-      period: "/[period]",
-      description: "[One-line plan description]",
+      name: "Silver — System Access",
+      price: "Custom",
+      period: "/engagement",
+      description: "For teams that want the full operating model and group-based guidance.",
       features: [
-        "[Feature 1]",
-        "[Feature 2]",
-        "[Feature 3]",
-        "[Feature 4]",
+        "Full access to the Enterprise Deal OS workflows and templates",
+        "Deal Loop, Pipeline Model, and Forecast Engine definitions",
+        "Example checklists and review sheets",
+        "Group implementation calls focused on real pipelines",
       ],
     },
     {
-      name: "[Plan name]",
-      price: "$[amount]",
-      period: "/[period]",
-      description: "[One-line plan description]",
+      name: "Gold — Guided Execution",
+      price: "Custom",
+      period: "/engagement",
+      description: "For teams that want structured rollout plus private deal reviews.",
       features: [
-        "[Feature 1]",
-        "[Feature 2]",
-        "[Feature 3]",
-        "[Feature 4]",
-        "[Feature 5]",
+        "Everything in Silver",
+        "1:1 reviews on active opportunities",
+        "Support on risk, stakeholders, and next steps",
+        "Help applying the model to your current pipeline",
+        "Guidance on integrating with your existing CRM process",
       ],
     },
     {
-      name: "[Plan name]",
-      price: "$[amount]",
-      period: "/[period]",
-      description: "[One-line plan description]",
+      name: "Platinum — Complex Accounts",
+      price: "Custom",
+      period: "/engagement",
+      description: "For high-quota sellers and teams managing large, multi-threaded accounts.",
       features: [
-        "[Feature 1]",
-        "[Feature 2]",
-        "[Feature 3]",
-        "[Feature 4]",
-        "[Feature 5]",
-        "[Feature 6]",
+        "Everything in Gold",
+        "Ongoing support on large strategic accounts",
+        "Help designing multi-threading plans for complex buying groups",
+        "Deeper work on forecast calibration across regions or segments",
+        "Support for quarterly and annual planning cycles",
+        "Optional sessions with leadership on operating model design",
       ],
     },
   ];
@@ -49,7 +49,7 @@ export function PricingSection() {
     <section className="py-20 scroll-mt-24" id="pricing">
       <Container>
         <h2 className="text-2xl sm:text-3xl font-bold text-center mb-12 tracking-tight">
-          Simple, transparent pricing
+          Simple, transparent programs
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {plans.map((plan, index) => {
@@ -80,8 +80,8 @@ export function PricingSection() {
                 ))}
               </ul>
               <Link href="#cta" className="block w-full">
-                <Button variant="secondary" className="w-full">
-                  Get started
+                <Button variant={isFeatured ? "primary" : "secondary"} className="w-full">
+                  Get a 15-minute pipeline review
                 </Button>
               </Link>
             </div>

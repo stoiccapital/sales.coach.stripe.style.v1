@@ -4,21 +4,21 @@ import { Sparkles, Zap, Target } from "lucide-react";
 export function UseCasesSection() {
   const useCases = [
     {
-      title: "[Use case name]",
+      title: "Enterprise AEs",
       description:
-        "[One-line description of how product solves this use case]",
+        "Run a consistent weekly loop on active deals, reduce blind spots, and keep next steps owned, dated, and tied to customer actions.",
       icon: Sparkles,
     },
     {
-      title: "[Use case name]",
+      title: "First-line managers",
       description:
-        "[One-line description of how product solves this use case]",
+        "Use a shared model for deal reviews, pipeline quality, and forecast discussions instead of debating opinions and stages.",
       icon: Zap,
     },
     {
-      title: "[Use case name]",
+      title: "Revenue & Ops leaders",
       description:
-        "[One-line description of how product solves this use case]",
+        "Apply a simple operating system across teams to improve forecast stability, pipeline fidelity, and quarter-end predictability.",
       icon: Target,
     },
   ];
@@ -27,7 +27,7 @@ export function UseCasesSection() {
     <section className="py-20">
       <Container>
         <h2 className="text-2xl sm:text-3xl font-bold text-center mb-12 tracking-tight">
-          Built for [target audience]
+          Built for enterprise sales teams
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {useCases.map((useCase, index) => {

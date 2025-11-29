@@ -3,24 +3,24 @@ import { Container } from "../../_components/ui/container";
 export function MetricsSection() {
   const metrics = [
     {
-      number: "[Large number]",
-      label: "[Metric label]",
-      context: "[One-line context or description]",
+      number: "4",
+      label: "Core workflows",
+      context: "Deal Loop, Pipeline Model, Multi-Threading, and Forecast Engine.",
     },
     {
-      number: "[Large number]",
-      label: "[Metric label]",
-      context: "[One-line context or description]",
+      number: "30",
+      label: "Minutes per week",
+      context: "Typical time required per seller once the system is in place.",
     },
     {
-      number: "[Large number]",
-      label: "[Metric label]",
-      context: "[One-line context or description]",
+      number: "12",
+      label: "Weeks to embed",
+      context: "Usually enough cycles to establish the new operating rhythm.",
     },
     {
-      number: "[Large number]",
-      label: "[Metric label]",
-      context: "[One-line context or description]",
+      number: "1",
+      label: "Shared model",
+      context: "A single structure for deals, pipeline, and forecasts.",
     },
   ];
 
@@ -29,7 +29,7 @@ export function MetricsSection() {
       <Container>
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
           <p className="text-lg text-muted-foreground">
-            Trusted by teams worldwide
+            A lightweight system designed for consistent execution
           </p>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">

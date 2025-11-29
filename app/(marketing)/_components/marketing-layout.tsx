@@ -10,20 +10,20 @@ export function MarketingLayout({ children }: MarketingLayoutProps) {
   return (
     <div className="min-h-screen flex flex-col bg-background text-foreground">
       <Navbar
-        logoLabel="Brand"
+        logoLabel="Enterprise Deal OS"
         navLinks={[
           { label: "Product", href: "#product" },
           { label: "Pricing", href: "#pricing" },
           { label: "FAQ", href: "#faq" },
         ]}
-        ctaLabel="Get started"
+        ctaLabel="Get a 15-minute pipeline review"
         ctaHref="#cta"
         showBorder
       />
       <main className="flex-1">{children}</main>
       <Footer
-        brandLabel="Brand"
-        copyrightLabel="© 2025 Brand. All rights reserved."
+        brandLabel="Enterprise Deal OS"
+        copyrightLabel="© 2025 Enterprise Deal OS. All rights reserved."
         linkGroups={[
           {
             heading: "Product",

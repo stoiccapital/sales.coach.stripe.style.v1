@@ -10,18 +10,17 @@ export function HeroSection() {
           {/* Text Column - 55% */}
           <div className="lg:col-span-7 space-y-6">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-              Build faster. Ship smarter.
+              A system for managing enterprise deals with more consistency.
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl">
-              [Product name] helps [target audience] [primary outcome] without{" "}
-              [main pain point].
+              Enterprise Deal OS defines clear checks, cadences, and rules for how you qualify, advance, and forecast complex opportunities, so stages, risks, and forecasts are less opinion-driven.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link href="#cta">
-                <Button variant="primary">Get started</Button>
+                <Button variant="primary">Get a 15-minute pipeline review</Button>
               </Link>
               <Link href="#product">
-                <Button variant="secondary">Learn more</Button>
+                <Button variant="secondary">See how it works</Button>
               </Link>
             </div>
           </div>
@@ -29,7 +28,7 @@ export function HeroSection() {
           <div className="lg:col-span-5">
             <div className="relative aspect-square lg:aspect-[4/3] rounded-2xl bg-muted border border-border shadow-sm ring-1 ring-border/40 flex items-center justify-center">
               <span className="text-sm text-muted-foreground">
-                [Hero visual placeholder]
+                Deal and pipeline operating model overview
               </span>
             </div>
           </div>

@@ -16,18 +16,18 @@ export default function TemplatePage() {
       <ProblemSolutionSection />
       <FeatureSection
         variant="image-left"
-        headline="Feature name"
-        description="Feature description in 2-3 sentences. Key benefit. Use case context."
+        headline="Deal Loop"
+        description="A weekly review that checks each active opportunity for single-threading, unclear decision criteria, weak or missing next steps, and unrealistic close dates. The output is a dated, owned next step tied to a customer action—or an explicit decision to deprioritize the deal."
       />
       <FeatureSection
         variant="image-right"
-        headline="Feature name"
-        description="Feature description in 2-3 sentences. Key benefit. Use case context."
+        headline="Pipeline Model"
+        description="A scoring method that evaluates each deal on stakeholder coverage, quality of discovery notes, evidence of business impact, and alignment between stage and actual progress. The result is a ranked pipeline that shows which deals to advance, which to monitor, and which to clean out."
       />
       <FeatureSection
         variant="image-left"
-        headline="Feature name"
-        description="Feature description in 2-3 sentences. Key benefit. Use case context."
+        headline="Forecast Engine"
+        description="A small set of rules for when a deal can enter commit, how to treat late-stage slippage, and how to adjust for missing stakeholders or weak evidence. This supports forecasts that track closer to actual close rates and reduces end-of-quarter surprises."
       />
       <UseCasesSection />
       <MetricsSection />
